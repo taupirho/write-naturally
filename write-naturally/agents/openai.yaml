@@ -1,0 +1,4 @@
+interface:
+  display_name: "Write Naturally"
+  short_description: "Write clear, specific, natural-sounding prose"
+  default_prompt: "Use $write-naturally to draft this in a clear, specific, natural voice."
