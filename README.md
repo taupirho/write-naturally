@@ -30,7 +30,13 @@ When revising existing text, it also instructs Codex to preserve the original me
 
 ## Using the skill
 
-Install the [`write-naturally`](write-naturally/) folder in your Codex skills directory, then mention `$write-naturally` in a prompt:
+Clone the repository directly into your Codex skills directory:
+
+```powershell
+git clone https://github.com/taupirho/write-naturally.git "$HOME\.codex\skills\write-naturally"
+```
+
+Then mention `$write-naturally` in a prompt:
 
 ```text
 Use $write-naturally to rewrite this email so it sounds direct and friendly:
@@ -46,5 +52,5 @@ Codex may also activate the skill automatically when asked to make prose sound m
 
 ## Skill files
 
-- [`SKILL.md`](write-naturally/SKILL.md): Instructions and triggering description
-- [`agents/openai.yaml`](write-naturally/agents/openai.yaml): Codex interface metadata
+- [`SKILL.md`](SKILL.md): Instructions and triggering description
+- [`agents/openai.yaml`](agents/openai.yaml): Codex interface metadata
