@@ -50,6 +50,17 @@ Use $write-naturally to revise this article while preserving its meaning and fac
 
 Codex may also activate the skill automatically when asked to make prose sound more natural, less robotic, or less like generic AI-generated writing.
 
+## Create the skill from scratch
+Alternatively, if you're on another coding agent e,g Cursor, Claude etc .., you can create your own skill file.
+Here is the prompt I used to create write-naturally.
+
+```
+read this wikipedia post on signs of ai writing and produce a skill that can be used to
+write more naturally, the way a human would
+
+https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing
+```
+
 ## Skill files
 
 - [`SKILL.md`](SKILL.md): Instructions and triggering description
